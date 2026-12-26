@@ -3,3 +3,5 @@ models/
 data/
 __pycache__/
 *.pyc
+test_vuln.py
+test_fixed.py
